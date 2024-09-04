@@ -1,1 +1,1 @@
-Me
+This page will tell everything about the stylist such as where they're from and why they started doing hair.
