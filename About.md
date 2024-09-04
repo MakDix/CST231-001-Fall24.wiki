@@ -1,2 +1,2 @@
 # About Me
-My name is Synaii and I do hair
+My name is Synaii and I do hair.
