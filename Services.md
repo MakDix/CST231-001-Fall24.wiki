@@ -1,1 +1,4 @@
 # Services
+* Locs
+* Wigs
+* Braids
