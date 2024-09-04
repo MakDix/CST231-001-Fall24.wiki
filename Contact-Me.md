@@ -1,1 +1,1 @@
-Instagram:
+This page will contain a link to the stylist's social media pages.
