@@ -1,6 +1,2 @@
 # Home
-## Services
-* Locs
-* Wigs
-* Braids
-### About
+## Styled by Nai
